@@ -1,4 +1,4 @@
-FROM rust:1.99-slim-trixie AS builder
+FROM rust:1.101-slim-trixie AS builder
 WORKDIR /build
 
 # Cache dependencies separately from the application sources.
